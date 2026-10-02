@@ -1,0 +1,110 @@
+{
+  "source": "synthetic",
+  "n_days": 2762,
+  "reconciliation": {
+    "target": {
+      "exceptions": 29,
+      "rate_pc": 1.28
+    },
+    "independent_exceptions": 29,
+    "independent_rate_pc": 1.282,
+    "matches": true
+  },
+  "benchmark": {
+    "champion": {
+      "exceptions": 29,
+      "rate_pc": 1.282,
+      "kupiec_p": 0.1964,
+      "worst_250d": 11,
+      "mean_var": 16160
+    },
+    "challenger": {
+      "exceptions": 30,
+      "rate_pc": 1.326,
+      "kupiec_p": 0.1375,
+      "worst_250d": 7,
+      "mean_var": 15600
+    }
+  },
+  "window_sensitivity": [
+    {
+      "window": 250,
+      "n_obs": 2512,
+      "exceptions": 37,
+      "expected": 25.1,
+      "rate_pc": 1.473,
+      "kupiec_p": 0.026,
+      "worst_250d": 8,
+      "mean_var": 15426
+    },
+    {
+      "window": 500,
+      "n_obs": 2262,
+      "exceptions": 29,
+      "expected": 22.6,
+      "rate_pc": 1.282,
+      "kupiec_p": 0.1964,
+      "worst_250d": 11,
+      "mean_var": 16160
+    },
+    {
+      "window": 1000,
+      "n_obs": 1762,
+      "exceptions": 19,
+      "expected": 17.6,
+      "rate_pc": 1.078,
+      "kupiec_p": 0.7442,
+      "worst_250d": 9,
+      "mean_var": 16175
+    }
+  ],
+  "confidence_sensitivity": [
+    {
+      "alpha": 0.95,
+      "exceptions": 121,
+      "expected": 113.1,
+      "rate_pc": 5.349,
+      "kupiec_p": 0.4509,
+      "mean_var": 9956
+    },
+    {
+      "alpha": 0.975,
+      "exceptions": 62,
+      "expected": 56.6,
+      "rate_pc": 2.741,
+      "kupiec_p": 0.4697,
+      "mean_var": 12592
+    },
+    {
+      "alpha": 0.99,
+      "exceptions": 29,
+      "expected": 22.6,
+      "rate_pc": 1.282,
+      "kupiec_p": 0.1964,
+      "mean_var": 16160
+    }
+  ],
+  "regime_performance": [
+    {
+      "regime": "calm",
+      "days": 2170,
+      "exceptions": 20,
+      "expected": 21.7,
+      "rate_pc": 0.922,
+      "ratio_to_expected": 0.92
+    },
+    {
+      "regime": "rates_shock",
+      "days": 92,
+      "exceptions": 9,
+      "expected": 0.9,
+      "rate_pc": 9.783,
+      "ratio_to_expected": 9.78
+    }
+  ],
+  "stability": {
+    "mean_abs_daily_var_change_pc": 0.113,
+    "max_daily_var_jump_pc": 16.94,
+    "days_var_moved_gt_10pc": 4
+  }
+}
